@@ -1,0 +1,72 @@
+"""Textos do Gradius 2 (MSX) em português, traduzidos do roteiro japonês da ROM.
+Cada texto: lista de (linha, coluna, frase). Coluna None = centralizado. Só maiúsculas."""
+C = None
+# ---- abertura (banco 10). A chave é o endereço do texto japonês original
+ABERTURA = {
+ 0xA8B9: [(6, C, "DEVO DEIXAR APENAS A VERDADE."), (9, C, "ÀS VEZES, A VERDADE É MAIS"), (11, C, "DURA E TRISTE DO QUE TUDO."),
+          (13, C, "MAS SÓ A VERDADE PODE"), (15, C, "DAR ORIGEM A UMA NOVA VIDA."),
+          (19, C, "HISTÓRIA DO PLANETA GRADIUS"), (21, C, "LIVRO XIII, PREFÁCIO")],
+ 0xA933: [(17, 1, "ANO CÓSMICO 6664. O DR. VENOM,"), (19, 1, "DIRETOR DA AGÊNCIA ESPACIAL, E"),
+          (21, 1, "MAIS NOVE TENTAM UM GOLPE."), (23, 1, "O IMPERADOR CHAMA O EXÉRCITO.")],
+ 0xA981: [(17, 1, "ANO CÓSMICO 6664. O GOLPE"), (19, 1, "FRACASSA, E OS DEZ SÃO PRESOS."),
+          (21, 1, "O IMPERADOR LARS XVII OS EXILA"), (23, 1, "NO PLANETA SARD.")],
+ 0xA9CD: [(17, 2, "ANO CÓSMICO 6665. MORRE O"), (19, 2, "IMPERADOR LARS XVII. VENOM E"),
+          (21, 2, "SEUS NOVE ALIADOS FOGEM DE"), (23, 2, "SARD E DESAPARECEM.")],
+ 0xAA0F: [(17, 2, "ANO CÓSMICO 6665. O IMPÉRIO"), (19, 2, "CONCLUI O METALION, CAÇA"),
+          (21, 2, "HIPERESPACIAL SUCESSOR DA"), (23, 2, "VIC VIPER.")],
+ 0xAA50: [(15, 1, "ANO CÓSMICO 6666. OS SETE"), (17, 1, "PLANETAS DO NEO SPACE PLANT"), (19, 1, "SILENCIAM DE REPENTE. É O"),
+          (21, 1, "INCIDENTE PESADELO SILENCIOSO,"), (23, 1, "UMA INVASÃO MISTERIOSA.")],
+ 0xAAB4: [(17, 1, "ANO CÓSMICO 6666. O INVASOR"), (19, 1, "ERA VENOM, QUE RESSURGIU.")],
+ 0xAAD9: [(21, 1, "SERVO DOS BACTERIAN, ELE AGORA"), (23, 1, "TEM GRADIUS COMO ALVO.")],
+ 0xAB2E: [(17, 1, '"EXILADO EM SARD POR LARS,'), (19, 1, "VENOM FUGIU PARA O PLANETA SIN"), (21, 1, 'COM A AJUDA DOS BACTERIAN."')],
+ 0xAB72: [(17, 1, '"DE SUA BASE EM SIN, VENOM'), (19, 1, "INVADIU OS SETE PLANETAS UM A"),
+          (21, 1, "UM. AGORA, A INVASÃO ESTÁ"), (23, 1, 'PRESTES A CHEGAR A GRADIUS."')],
+ 0xABD1: [(17, 1, '"PARA DETER VENOM, É PRECISO'), (19, 1, "RECUPERAR OS SETE PLANETAS E"), (21, 1, 'DERROTÁ-LO NO PLANETA SIN."')],
+ 0xAC19: [(17, 2, "ANO CÓSMICO 6666. O IMPÉRIO"), (19, 2, "DECIDE ENVIAR O METALION. O"),
+          (21, 2, "PILOTO SERÁ JAMES BURTON,"), (23, 2, "VETERANO DA VIC VIPER.")],
+ 0xAC70: [(17, C, "JAMES BURTON"), (19, C, "NASCIDO EM 6641"), (21, C, "CORONEL DA FORÇA ESPACIAL"), (23, C, "EX-PILOTO DA VIC VIPER")],
+}
+# nestas telas as letras vêm da segunda cópia da fonte (esmaecimento separado do desenho)
+SEGUNDA_FONTE = {0xAA50, 0xAAD9}
+# ---- meio da história e final (banco 14)
+FIM = {
+ 0x922C: [(17, C, '"FINALMENTE CHEGUEI A SIN!"')],
+ 0x9241: [(19, C, '"ONDE ESTÁ VENOM...?"')],
+ 0x9251: [(21, C, '"ESTRANHO! O RADAR NÃO REAGE!"')],
+ 0x9267: [(23, C, '"...PARA ONDE ELE FOI?!"')],
+ 0x928D: [(17, C, '"CONTROLE: METALION, CÂMBIO!"')],
+ 0x92AE: [(19, C, '"AQUI É O METALION!"')],
+ 0x92BD: [(21, C, '"VENOM SE APROXIMA DE GRADIUS!'), (23, C, 'VOLTE IMEDIATAMENTE!"')],
+ 0x92F1: [(17, C, '"VOLTE JÁ PARA GRADIUS!"')],
+ 0x930E: [(19, C, '"O QUÊ?!"')],
+ 0x9317: [(17, 2, '"AO SABER QUE O METALION IA'), (19, 2, "PARA SIN, VENOM EMBARCOU NA"), (21, 2, "NAVE-MÃE E PARTIU RUMO A"), (23, 2, 'GRADIUS."')],
+ 0x9361: [(17, 1, '"AVISADO DE QUE VENOM JÁ SE'), (19, 1, "APROXIMAVA DE GRADIUS, O"), (21, 1, "METALION PARTIU A TODA"),
+          (23, 1, 'VELOCIDADE ATRÁS DELE."')],
+ 0x93C4: [(17, C, '"METALION CHAMANDO CONTROLE."')],
+ 0x93E4: [(19, C, '"VENCI AS FORÇAS DE VENOM."')],
+ 0x93FC: [(21, C, '"PARABÉNS, JAMES!"')],
+ 0x940D: [(23, C, '"A PAZ VAI VOLTAR A GRADIUS."')],
+ 0x942D: [(17, C, '"ASSIM ESPERO. MAS OS'), (19, C, "BACTERIAN NÃO FORAM VENCIDOS."), (21, C, "A PAZ SÓ SERÁ COMPLETA QUANDO"), (23, C, 'ELES SUMIREM DO UNIVERSO."')],
+ 0x9486: [(17, C, '"...E, QUANDO ESSA HORA'), (19, C, 'CHEGAR, VOCÊ LUTARÁ DE NOVO?"')],
+ 0x94A1: [(21, C, '"BEM... VOU PENSAR NISSO'), (23, C, 'TOCANDO UM ROCK."')],
+ 0x950F: [(17, 2, "ANO CÓSMICO 6666. O METALION"), (19, 2, "DERROTA VENOM, E A PAZ VOLTA"), (21, 2, "AO PLANETA GRADIUS.")],
+}
+EMERGENCIA = [(9, 11, "EMERGÊNCIA")]            # piscando na cabine
+ULTIMA = [(1, C, "ANO CÓSMICO 6667"), (3, C, "O CONSELHO IMPERIAL NOMEIA"), (5, C, "JAMES BURTON IMPERADOR,"), (7, C, "COM O NOME DE LARS XVIII."),
+          (10, C, "ANO CÓSMICO 6669"), (12, C, "OS 7 PLANETAS SÃO RESTAURADOS."), (14, C, "GRADIUS ESTÁ RECONSTRUÍDO."),
+          (18, C, "HISTÓRIA DO PLANETA GRADIUS"), (20, C, "LIVRO XIII"), (22, C, "POR LARS XVIII")]
+# ---- título
+TITULO = [(0, 9, "©KONAMI 1987"), (14, 10, "MODO DE JOGO"), (17, 13, "1 JOGADOR")]
+TITULO2 = [(19, 13, "2 JOGADORES")]
+APRESENTA = [(0, C, "KONAMI APRESENTA")]
+SAGA = [(16, C, "A SAGA GRADIUS CONTINUA"), (18, C, "COM"), (20, C, "A MAIOR AVENTURA"), (22, C, "CÓSMICA DE TODAS")]
+# ---- jogo (banco 3)
+JOGO = dict(UM=[(17, 13, "1 JOGADOR")], DOIS=[(19, 13, "2 JOGADORES")], J1=[(6, 11, "JOGADOR 1")], J2=[(6, 11, "JOGADOR 2")],
+            FIM=[(8, 10, "FIM DE JOGO"), (10, 10, "CONTINUAR F5")], RECORDE=[(14, 12, "RECORDE")],
+            FINAL=[(11, 14, "FIM"), (17, 10, "CONTINUAR F5")], ESPACO=[(17, 9, "APERTE ESPAÇO")],
+            ATE=[(17, 11, "ATÉ BREVE!")], VAMOS=[(11, 13, "VAMOS!")])
+OBTIDO, NADA = " ITEM OBTIDO", " NENHUM"      # 12 e 7 letras
+# ---- barra de poderes (número do original: texto)
+BARRA = {0: "ATIVAR", 1: "RESERVA", 2: "VELOZ", 3: "MÍSSIL 1", 4: "MÍSSIL 2", 5: "NAPALM", 6: "RAIO TRASEIRO", 7: "DUPLO",
+         8: "ANEL REFLEXO", 9: "LANÇA-CHAMAS", 10: "LASER ACIMA 1", 11: "LASER ACIMA 2", 12: "LASER ABAIXO 1", 13: "LASER ABAIXO 2",
+         14: "LASER 1", 15: "LASER 2", 16: "LASER LONGO", 17: "LASER VETORIAL", 18: "OPÇÃO 1", 19: "OPÇÃO 2", 20: "CAMPO DE FORÇA"}
